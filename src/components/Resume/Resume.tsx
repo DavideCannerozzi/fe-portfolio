@@ -1,5 +1,6 @@
 import { Worker, Viewer } from "@react-pdf-viewer/core";
 import "@react-pdf-viewer/core/lib/styles/index.css";
+import pdfWorkerUrl from "pdfjs-dist/build/pdf.worker.min.js?url";
 import Buttons from "../Buttons/Buttons";
 
 export default function Resume() {
@@ -17,7 +18,7 @@ export default function Resume() {
         Resume
       </h2>
       <div className="w-full max-w-[800px] h-[600px] border border-gray-300 shadow-xl">
-        <Worker workerUrl="https://unpkg.com/pdfjs-dist@3.4.120/build/pdf.worker.min.js">
+        <Worker workerUrl={pdfWorkerUrl}>
           <Viewer fileUrl="/DavideCannerozziFE_eng.pdf" />
         </Worker>
       </div>
