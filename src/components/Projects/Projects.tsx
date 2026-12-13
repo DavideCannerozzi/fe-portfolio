@@ -11,13 +11,18 @@ export default function Projects() {
         </span>
         Some Things I've Built
       </h2>
-      <div>
+      <div className="grid grid-cols-1 gap-y-12 gap-x-28 lg:grid-cols-2">
         {projects.map((project: ProjectsData) => (
-          <div
-            key={project.id}
-            className="flex flex-col-reverse lg:flex-row justify-between mt-10"
-          >
-            <div className="p-12 w-full lg:w-[40rem]">
+          <div key={project.id}>
+            <div className="flex aspect-[3/2] w-full items-center justify-center overflow-hidden shadow-xl/30">
+              <img
+                src={project.image}
+                alt={project.description}
+                loading="lazy"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
+            <div className="w-full p-6 md:p-8">
               <h3>{project.name}</h3>
               <p className="text-gray-900 italic mt-3">{project.description}</p>
               <p className="mt-4 mb-4">Development Tools:</p>
@@ -37,14 +42,6 @@ export default function Projects() {
               >
                 View Project
               </a>
-            </div>
-            <div className="flex-shrink-0 w-full lg:w-[35rem] h-[250px] lg:h-[350px] shadow-xl/30">
-              <img
-                src={project.image}
-                alt={project.description}
-                loading="lazy"
-                className="w-full h-full object-cover object-center"
-              />
             </div>
           </div>
         ))}
