@@ -3,9 +3,10 @@ import { describe, expect, it, test } from "vitest";
 import About from "./About";
 
 const paragraphs = [
-  /My name is Davide Cannerozzi/i,
-  /My journey into web development/i,
-  /I'm always looking for exciting/i,
+  /Frontend Developer focused on building/i,
+  /My experience includes professional development/i,
+  /I work with automated testing/i,
+  /Outside development, I'm passionate about music and cinema/i,
 ];
 
 const links = ["https://www.linkedin.com/in/davide-cannerozzi-developer/"];

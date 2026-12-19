@@ -15,20 +15,22 @@ export default function About() {
         About Me
       </h2>
       <p className="mb-6">
-        My name is Davide Cannerozzi. I'm a frontend developer & freelance web
-        developer passionate about music, cinema, and creating digital
-        experiences.
+        Frontend Developer focused on building accessible, performant, and
+        maintainable web applications with React, Next.js, and TypeScript.
       </p>
       <p className="mb-6">
-        My journey into web development combines self-taught learning with
-        hands-on professional experience. I've had the opportunity to work in
-        diverse environments, from international volunteer projects to agile
-        development teams, which has shaped my approach to problem-solving and
-        collaboration.
+        My experience includes professional development, freelance work,
+        international volunteer projects, personal applications deployed to
+        production, and open-source contributions.
       </p>
       <p className="mb-6">
-        I'm always looking for exciting, challenging projects that allow me to
-        grow as a developer and create meaningful digital experiences
+        I work with automated testing, REST APIs, accessibility, and modern
+        frontend workflows, with a strong focus on code quality and user
+        experience.
+      </p>
+      <p className="mb-6">
+        Outside development, I'm passionate about music and cinema and enjoy
+        continuously improving my skills.
       </p>
       <div id="contact" className="mt-6">
         <div className="md:flex flex-column items-center gap-4">
